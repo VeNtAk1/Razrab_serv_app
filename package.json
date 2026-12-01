@@ -1,0 +1,22 @@
+{
+  "name": "digital-goods-marketplace-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API for Digital Goods Marketplace",
+  "scripts": {
+    "dev": "tsx watch cmd/app/main.ts",
+    "build": "tsc",
+    "start": "node dist/cmd/app/main.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

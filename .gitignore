@@ -1,0 +1,21 @@
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Runtime
+*.pid
+*.seed
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
